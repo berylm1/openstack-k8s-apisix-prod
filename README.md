@@ -1,4 +1,4 @@
-# openstack-k8s-apisix-prod
+# openstack-prod
 
 # Production-Ready Kubernetes Microservices Deployment
 
