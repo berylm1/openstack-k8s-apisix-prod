@@ -30,9 +30,15 @@ func healthHandler(w http.ResponseWriter, r *http.Request) {
     fmt.Fprintf(w, "OK")
 }
 
+func readyHandler(w http.ResponseWriter, r *http.Request) {
+    w.WriteHeader(http.StatusOK)
+    fmt.Fprintf(w, "ready")
+}
+
 func main() {
     http.HandleFunc("/api/hello", handler)
     http.HandleFunc("/health", healthHandler)
+    http.HandleFunc("/ready", readyHandler)    
     
     port := "8080"
     log.Printf("Server starting on port %s", port)
